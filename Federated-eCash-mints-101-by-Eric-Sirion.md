@@ -1,4 +1,4 @@
-# Federated eCash mints 101 by Eric Sirion
+
 Curious about Federated eCash Mint but not sure what it’s all about? In this session, we’ll break down how it works, what you can actually do with it, and why it matters. From its privacy features to real-world use cases, we’ll cover everything you need to know in simple, no-nonsense terms. Whether you’re completely new or just looking to get a better understanding, this talk will help you figure out how Federated eCash Mint can make a difference.
 This presentation was recorded in October 2024 in Berlin, Germany during bitcoin++ conference, ecash edition.
 
